@@ -33,7 +33,7 @@ ffprobe -hide_banner "<файл>" 2>&1 | grep Duration
 
 ```bash
 PYTHONIOENCODING=utf-8 KMP_DUPLICATE_LIB_OK=TRUE \
-python ~/.claude/skills/call-translate/transcribe.py "<путь к файлу>" --out ~/call_work/<имя_без_пробелов> \
+python "<папка этого навыка>/transcribe.py" "<путь к файлу>" --out ~/call_work/<имя_без_пробелов> \
   2>&1 | grep -vE "symlink|warnings.warn"
 ```
 

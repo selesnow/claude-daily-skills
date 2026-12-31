@@ -22,7 +22,7 @@
 
 Нужны Python 3.10+, для голосовых ещё ffmpeg.
 
-1. Скопируйте эту папку в `~/.claude/skills/telegram-check`.
+1. Установите навык: `npx skills add selesnow/claude-daily-skills -g -s telegram-check`. Команды ниже выполняйте из папки навыка (для Claude Code это `~/.claude/skills/telegram-check`).
 2. `pip install -r requirements.txt`
 3. Для расшифровки голосовых: `pip install -r requirements-voice.txt`, затем `python scripts/transcribe.py --download` (модель занимает больше гигабайта).
 4. Получите свои `api_id` и `api_hash` (раздел выше).
