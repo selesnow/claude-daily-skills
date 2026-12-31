@@ -1,0 +1,8 @@
+{
+  "api_id": 123456,
+  "api_hash": "YOUR_API_HASH_FROM_MY_TELEGRAM_ORG",
+  "phone": "+10000000000",
+  "max_group_members": 20,
+  "max_age_days": 10,
+  "allow_send": false
+}

@@ -1,0 +1,8 @@
+# personal data must never get into git
+*.session
+*.session-journal
+config.json
+excluded_chats.json
+*.jsonl
+unread_snapshot.json
+__pycache__/
